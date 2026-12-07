@@ -1,0 +1,661 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="APEX MOTIVE — Precision European & Exotic Automotive Engineering, Performance Tuning, Ceramic Coating, and Bespoke Maintenance." />
+  <meta name="keywords" content="luxury auto repair, performance tuning, ceramic coating, exotic car maintenance, European auto service, dyno tuning" />
+  <meta name="author" content="APEX MOTIVE Engineering" />
+  <meta name="theme-color" content="#0a0b0e" />
+  <title>APEX MOTIVE | Bespoke Automotive Engineering & Performance</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Boxicons for Crisp UI Icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <span class="loader-brand">APEX<span>MOTIVE</span></span>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="APEX MOTIVE Home">
+        <i class="bx bxs-tachometer"></i>
+        <span>APEX<strong>MOTIVE</strong></span>
+      </a>
+
+      <nav class="navbar" id="navbar" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">Engineering</a></li>
+          <li><a href="#gallery" class="nav-link">Portfolio</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+        <a href="#booking" class="btn btn-primary nav-cta">Book Bay</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navbar">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=1920&q=80" alt="High-performance Porsche GT3 in dark studio" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge reveal-up">
+          <span class="pulse-dot"></span> CERTIFIED EXOTIC & MOTORSPORT DIVISION
+        </div>
+        <h1 class="hero-title reveal-up">
+          Precision Engineering.<br />
+          <span>Unrivaled Performance.</span>
+        </h1>
+        <p class="hero-subtitle reveal-up">
+          Factory-level diagnostics, bespoke ECU calibration, and concours-grade paint protection tailored for German, Italian, and British supercars.
+        </p>
+        <div class="hero-actions reveal-up">
+          <a href="#booking" class="btn btn-primary btn-lg">
+            Schedule Consultation <i class="bx bx-right-arrow-alt"></i>
+          </a>
+          <a href="#services" class="btn btn-outline btn-lg">
+            Explore Capabilities
+          </a>
+        </div>
+
+        <div class="hero-metrics reveal-up">
+          <div class="metric-item">
+            <span class="metric-label">Dyno Calibration</span>
+            <span class="metric-val">AWD 2,000+ HP</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-label">Warranty Safe</span>
+            <span class="metric-val">OEM Telemetry</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-label">Concierge</span>
+            <span class="metric-val">Enclosed Transport</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Strip -->
+    <section class="stats-section" aria-label="Company Milestones">
+      <div class="container stats-grid">
+        <div class="stat-card reveal-up">
+          <div class="stat-number-wrap">
+            <span class="stat-number" data-target="14">0</span><span class="stat-suffix">+</span>
+          </div>
+          <p class="stat-title">Years of Motorsport Heritage</p>
+        </div>
+        <div class="stat-card reveal-up">
+          <div class="stat-number-wrap">
+            <span class="stat-number" data-target="3850">0</span><span class="stat-suffix">+</span>
+          </div>
+          <p class="stat-title">Exotic Vehicles Serviced</p>
+        </div>
+        <div class="stat-card reveal-up">
+          <div class="stat-number-wrap">
+            <span class="stat-number" data-target="99">0</span><span class="stat-suffix">.8%</span>
+          </div>
+          <p class="stat-title">First-Time Diagnostic Accuracy</p>
+        </div>
+        <div class="stat-card reveal-up">
+          <div class="stat-number-wrap">
+            <span class="stat-number" data-target="48">0</span><span class="stat-suffix">Hr</span>
+          </div>
+          <p class="stat-title">Priority Turnaround Guarantee</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Carousel Section -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header-flex">
+          <div class="reveal-up">
+            <span class="section-tag">CORE CAPABILITIES</span>
+            <h2 class="section-title">Master-Level Automotive Care</h2>
+          </div>
+          <div class="carousel-controls reveal-up">
+            <button class="carousel-btn" id="servicePrev" aria-label="Previous Service">
+              <i class="bx bx-chevron-left"></i>
+            </button>
+            <button class="carousel-btn" id="serviceNext" aria-label="Next Service">
+              <i class="bx bx-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport" id="serviceViewport">
+          <div class="carousel-track" id="serviceTrack">
+            <!-- Card 1 -->
+            <article class="service-card">
+              <div class="service-img">
+                <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80" alt="Engine Performance Tuning" loading="lazy" />
+                <span class="service-tag">01 / PERFORMANCE</span>
+              </div>
+              <div class="service-body">
+                <h3>ECU & Dyno Calibration</h3>
+                <p>Custom Stage 1–3 fuel and ignition mapping on our linked all-wheel-drive Mustang dynamometer for linear power delivery.</p>
+                <ul class="service-features">
+                  <li><i class="bx bx-check"></i> Custom AFR & Boost Telemetry</li>
+                  <li><i class="bx bx-check"></i> TCU / PDK Shift Optimization</li>
+                </ul>
+                <a href="#booking" class="service-link" data-service="ECU & Dyno Calibration">Reserve Service <i class="bx bx-right-arrow-alt"></i></a>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="service-card">
+              <div class="service-img">
+                <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80" alt="Factory Scheduled Maintenance" loading="lazy" />
+                <span class="service-tag">02 / DIAGNOSTICS</span>
+              </div>
+              <div class="service-body">
+                <h3>OEM Factory Maintenance</h3>
+                <p>Dealer-alternative annual servicing using factory PIWIS, ISTA, and Leonardo diagnostic suites with digital service ledger updates.</p>
+                <ul class="service-features">
+                  <li><i class="bx bx-check"></i> Motul 300V & OEM Fluids</li>
+                  <li><i class="bx bx-check"></i> Full Borescope & Compression Audit</li>
+                </ul>
+                <a href="#booking" class="service-link" data-service="OEM Factory Maintenance">Reserve Service <i class="bx bx-right-arrow-alt"></i></a>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="service-card">
+              <div class="service-img">
+                <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=800&q=80" alt="Ceramic Coating & PPF" loading="lazy" />
+                <span class="service-tag">03 / PROTECTION</span>
+              </div>
+              <div class="service-body">
+                <h3>Self-Healing PPF & Ceramic</h3>
+                <p>Plotter-cut 10-mil optical-grade paint protection film wrapped seamlessly around edges, topped with 9H hydrophobic ceramic armor.</p>
+                <ul class="service-features">
+                  <li><i class="bx bx-check"></i> Multi-Stage Paint Correction</li>
+                  <li><i class="bx bx-check"></i> 10-Year Transferable Warranty</li>
+                </ul>
+                <a href="#booking" class="service-link" data-service="Self-Healing PPF & Ceramic">Reserve Service <i class="bx bx-right-arrow-alt"></i></a>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="service-card">
+              <div class="service-img">
+                <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=80" alt="Track Suspension & Corner Balancing" loading="lazy" />
+                <span class="service-tag">04 / CHASSIS</span>
+              </div>
+              <div class="service-body">
+                <h3>Track Alignment & Suspension</h3>
+                <p>Laser-guided kinematic alignment, coilover damping calibration, and four-corner scale balancing tailored to your driving weight.</p>
+                <ul class="service-features">
+                  <li><i class="bx bx-check"></i> Intercomp Wireless Corner Scales</li>
+                  <li><i class="bx bx-check"></i> Carbon-Ceramic Brake Servicing</li>
+                </ul>
+                <a href="#booking" class="service-link" data-service="Track Alignment & Suspension">Reserve Service <i class="bx bx-right-arrow-alt"></i></a>
+              </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="service-card">
+              <div class="service-img">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Bespoke Exhaust Systems" loading="lazy" />
+                <span class="service-tag">05 / ACOUSTICS</span>
+              </div>
+              <div class="service-body">
+                <h3>Titanium & Inconel Exhausts</h3>
+                <p>Valved motorsport exhaust fabrication and installation delivering weight savings, reduced backpressure, and unmistakable acoustic tone.</p>
+                <ul class="service-features">
+                  <li><i class="bx bx-check"></i> OEM Valve Controller Integration</li>
+                  <li><i class="bx bx-check"></i> High-Flow 200-Cell Sport Cats</li>
+                </ul>
+                <a href="#booking" class="service-link" data-service="Titanium & Inconel Exhausts">Reserve Service <i class="bx bx-right-arrow-alt"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="carousel-dots" id="serviceDots"></div>
+      </div>
+    </section>
+
+    <!-- About / Engineering Philosophy -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal-left">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1562141961-b5d1855d7f30?auto=format&fit=crop&w=1000&q=80" alt="Cleanroom automotive workshop bay" loading="lazy" />
+          </div>
+          <div class="about-floating-card">
+            <i class="bx bx-shield-quarter"></i>
+            <div>
+              <strong>ISO-Grade Cleanroom Bays</strong>
+              <span>Climate-controlled, zero-dust environment</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal-right">
+          <span class="section-tag">THE APEX STANDARD</span>
+          <h2 class="section-title">Where Surgical Cleanliness Meets Raw Horsepower</h2>
+          <p class="about-text">
+            Conventional repair shops treat performance machines like commuter appliances. At APEX MOTIVE, every vehicle enters an individually climate-controlled bay operated by factory-trained master technicians.
+          </p>
+          <p class="about-text">
+            We document every torque spec, fluid sample, and telemetry log with high-resolution photo reports sent directly to your client portal before a single bolt is turned.
+          </p>
+
+          <div class="pillar-list">
+            <div class="pillar-item">
+              <div class="pillar-icon"><i class="bx bx-chip"></i></div>
+              <div>
+                <h4>OEM Factory Telemetry</h4>
+                <p>Direct dealership-level software access for Porsche, Ferrari, Lamborghini, BMW M, and AMG.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon"><i class="bx bx-camera"></i></div>
+              <div>
+                <h4>Transparent Digital Inspection</h4>
+                <p>Live underside video inspection and itemized digital approval before any work begins.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Gallery with Lightbox -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header-center reveal-up">
+          <span class="section-tag">RECENT COMMISSIONS</span>
+          <h2 class="section-title">Selected Builds & Restorations</h2>
+          <p class="section-desc">Click any build below to inspect technical specifications and high-resolution studio photography.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal-up" tabindex="0"
+            data-src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1400&q=85"
+            data-title="Porsche 911 GT3 RS (992)"
+            data-spec="Full Satin PPF • Magnesium Center-Lock Alignment • Titanium Exhaust">
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=800&q=80" alt="Porsche 911 GT3 RS" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">TRACK PREP</span>
+              <h3>Porsche 911 GT3 RS</h3>
+              <span class="gallery-zoom"><i class="bx bx-expand-alt"></i> Inspect Build</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal-up" tabindex="0"
+            data-src="https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&w=1400&q=85"
+            data-title="Ferrari F8 Tributo"
+            data-spec="Stage 2 ECU Calibration (810 HP) • Novitec Suspension Geometry">
+            <img src="https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&w=800&q=80" alt="Ferrari F8 Tributo" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">TUNING</span>
+              <h3>Ferrari F8 Tributo</h3>
+              <span class="gallery-zoom"><i class="bx bx-expand-alt"></i> Inspect Build</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal-up" tabindex="0"
+            data-src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=1400&q=85"
+            data-title="Audi R8 V10 Performance"
+            data-spec="Twin-Turbo Conversion • Motec Engine Management • Ceramic Coating">
+            <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=800&q=80" alt="Audi R8 V10" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">MOTORSPORT</span>
+              <h3>Audi R8 V10 Performance</h3>
+              <span class="gallery-zoom"><i class="bx bx-expand-alt"></i> Inspect Build</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal-up" tabindex="0"
+            data-src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1400&q=85"
+            data-title="Mercedes-AMG GT Black Series"
+            data-spec="Concours 3-Stage Paint Correction • Track Corner Balancing">
+            <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=80" alt="Mercedes-AMG GT" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">PROTECTION</span>
+              <h3>Mercedes-AMG GT</h3>
+              <span class="gallery-zoom"><i class="bx bx-expand-alt"></i> Inspect Build</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal-up" tabindex="0"
+            data-src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=85"
+            data-title="BMW M4 CSL"
+            data-spec="KW V4 Clubsport Coilovers • Carbon Ceramic Brake Upgrade">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80" alt="BMW M4 CSL" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">CHASSIS</span>
+              <h3>BMW M4 CSL</h3>
+              <span class="gallery-zoom"><i class="bx bx-expand-alt"></i> Inspect Build</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal-up" tabindex="0"
+            data-src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1400&q=85"
+            data-title="McLaren 720S Spider"
+            data-spec="Inconel Downpipes • Custom Dyno Map • Full Body Stealth PPF">
+            <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=80" alt="McLaren 720S" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">BESPOKE</span>
+              <h3>McLaren 720S Spider</h3>
+              <span class="gallery-zoom"><i class="bx bx-expand-alt"></i> Inspect Build</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Reviews Carousel -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header-center reveal-up">
+          <span class="section-tag">CLIENT TESTIMONIALS</span>
+          <h2 class="section-title">Trusted by Collectors & Track Drivers</h2>
+        </div>
+
+        <div class="reviews-wrapper reveal-up">
+          <div class="reviews-viewport">
+            <div class="reviews-track" id="reviewsTrack">
+              <div class="review-slide">
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+                </div>
+                <blockquote class="review-quote">
+                  “APEX MOTIVE corner-balanced and aligned my 992 GT3 prior to Laguna Seca. Shaved 1.8 seconds off my personal best on the very first session. Their telemetry reports are unmatched.”
+                </blockquote>
+                <div class="review-author">
+                  <div class="author-avatar">MR</div>
+                  <div>
+                    <strong>Marcus Vance-Reynolds</strong>
+                    <span>2023 Porsche 911 GT3</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-slide">
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+                </div>
+                <blockquote class="review-quote">
+                  “I wouldn't trust any dealership with my F8 Tributo. The level of surgical cleanliness in their bays and the wrapped edges on my full-body PPF look like factory paint.”
+                </blockquote>
+                <div class="review-author">
+                  <div class="author-avatar">EC</div>
+                  <div>
+                    <strong>Elena Rostova-Chen</strong>
+                    <span>2022 Ferrari F8 Tributo</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-slide">
+                <div class="review-stars" aria-label="5 out of 5 stars">
+                  <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+                </div>
+                <blockquote class="review-quote">
+                  “Their Stage 2 ECU and TCU calibration completely transformed my AMG GT R. Power delivery is silky smooth, with zero heat soak even after 30-minute hot lapping sessions.”
+                </blockquote>
+                <div class="review-author">
+                  <div class="author-avatar">DK</div>
+                  <div>
+                    <strong>Devon Sterling-Kerr</strong>
+                    <span>2021 Mercedes-AMG GT R</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-nav">
+            <button class="carousel-btn" id="reviewPrev" aria-label="Previous Review">
+              <i class="bx bx-chevron-left"></i>
+            </button>
+            <div class="review-indicators" id="reviewDots"></div>
+            <button class="carousel-btn" id="reviewNext" aria-label="Next Review">
+              <i class="bx bx-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion & Booking Form Split Section -->
+    <section class="section booking-faq-section" id="faq">
+      <div class="container split-layout">
+        <!-- FAQ Column -->
+        <div class="faq-column reveal-left">
+          <span class="section-tag">TECHNICAL FAQ</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Everything you need to know about our engineering protocols, warranty compliance, and vehicle logistics.</p>
+
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item active">
+              <button class="accordion-header" aria-expanded="true">
+                <span>Does independent servicing void my manufacturer warranty?</span>
+                <i class="bx bx-plus"></i>
+              </button>
+              <div class="accordion-content">
+                <p>No. Under federal Magnuson-Moss regulations, scheduled maintenance performed using OEM parts and factory-approved lubricants preserves your full factory warranty. We also log services directly into OEM digital service registries.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header" aria-expanded="false">
+                <span>Do you offer enclosed vehicle transport?</span>
+                <i class="bx bx-plus"></i>
+              </button>
+              <div class="accordion-content">
+                <p>Yes. Our climate-controlled, air-ride enclosed transporter with low-angle hydraulic liftgate provides door-to-door pickup and delivery within a 150-mile radius of our facility.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header" aria-expanded="false">
+                <span>How long does a full-body PPF & ceramic installation take?</span>
+                <i class="bx bx-plus"></i>
+              </button>
+              <div class="accordion-content">
+                <p>A complete concours paint correction, custom edge-wrapped 10-mil PPF installation, and multi-layer ceramic curing requires 5 to 7 business days inside our dust-free cleanroom studio.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header" aria-expanded="false">
+                <span>Can I revert my ECU calibration back to stock?</span>
+                <i class="bx bx-plus"></i>
+              </button>
+              <div class="accordion-content">
+                <p>Absolutely. We archive your encrypted factory ROM file on our secure servers, allowing complimentary flash-back to factory OEM calibration at any point during your ownership.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Form Column -->
+        <div class="booking-column reveal-right" id="booking">
+          <div class="booking-card">
+            <span class="section-tag">RESERVE A BAY</span>
+            <h3>Schedule Service Consultation</h3>
+            <p>Receive a tailored engineering estimate and bay availability within 2 business hours.</p>
+
+            <form id="bookingForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName">Full Name *</label>
+                  <input type="text" id="fullName" name="fullName" placeholder="Alexander Sterling" required />
+                  <span class="error-msg" id="fullNameError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+1 (555) 234-5678" required />
+                  <span class="error-msg" id="phoneError"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" placeholder="alex@domain.com" required />
+                  <span class="error-msg" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="vehicle">Vehicle Year / Make / Model *</label>
+                  <input type="text" id="vehicle" name="vehicle" placeholder="2024 Porsche 911 Turbo S" required />
+                  <span class="error-msg" id="vehicleError"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="serviceSelect">Primary Service *</label>
+                  <select id="serviceSelect" name="serviceSelect" required>
+                    <option value="">Select a division...</option>
+                    <option value="ECU & Dyno Calibration">ECU & Dyno Calibration</option>
+                    <option value="OEM Factory Maintenance">OEM Factory Maintenance</option>
+                    <option value="Self-Healing PPF & Ceramic">Self-Healing PPF & Ceramic</option>
+                    <option value="Track Alignment & Suspension">Track Alignment & Suspension</option>
+                    <option value="Titanium & Inconel Exhausts">Titanium & Inconel Exhausts</option>
+                  </select>
+                  <span class="error-msg" id="serviceSelectError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="preferredDate">Preferred Drop-Off Date *</label>
+                  <input type="date" id="preferredDate" name="preferredDate" required />
+                  <span class="error-msg" id="preferredDateError"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="notes">Project Notes / Telemetry Goals</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Describe desired modifications, track dates, or symptoms..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                Confirm Bay Request <i class="bx bx-check-shield"></i>
+              </button>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <i class="bx bxs-tachometer"></i>
+          <span>APEX<strong>MOTIVE</strong></span>
+        </a>
+        <p>Bespoke automotive engineering, motorsport preparation, and concours surface preservation for discerning drivers.</p>
+        <div class="social-links">
+          <a href="#home" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+          <a href="#home" aria-label="YouTube"><i class="bx bxl-youtube"></i></a>
+          <a href="#home" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Divisions</h4>
+        <ul>
+          <li><a href="#services">ECU & Dyno Tuning</a></li>
+          <li><a href="#services">Factory Maintenance</a></li>
+          <li><a href="#services">PPF & Ceramic Studio</a></li>
+          <li><a href="#services">Track Corner Balancing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#about">The APEX Standard</a></li>
+          <li><a href="#gallery">Recent Builds</a></li>
+          <li><a href="#reviews">Client Reviews</a></li>
+          <li><a href="#booking">Reserve a Bay</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Headquarters</h4>
+        <ul>
+          <li><i class="bx bx-map"></i> 740 Motorsport Way, Suite 100</li>
+          <li><i class="bx bx-phone"></i> +1 (800) 555-APEX</li>
+          <li><i class="bx bx-time-five"></i> Mon – Sat: 8:00 AM – 6:30 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 APEX MOTIVE Engineering LLC. All rights reserved.</p>
+      <p>Precision Built • Telemetry Verified</p>
+    </div>
+  </footer>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">
+        <i class="bx bx-x"></i>
+      </button>
+      <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous Image">
+        <i class="bx bx-chevron-left"></i>
+      </button>
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightboxImg" />
+        <figcaption class="lightbox-caption">
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxSpec"></p>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav next" id="lightboxNext" aria-label="Next Image">
+        <i class="bx bx-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bx bx-up-arrow-alt"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
